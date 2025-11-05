@@ -18,9 +18,6 @@
     "source": "https://github.com/opencart/opencart/releases",
     "docs": "http://docs.opencart.com/"
   },
-  "config": {
-    "vendor-dir": "upload/system/storage/vendor/"
-  },
   "require": {
     "php": ">=8.0.2",
     "scssphp/scssphp": "^1.10.0",
@@ -31,5 +28,8 @@
       "psr-4": {
           "Tools\\PHPStan\\": "tools/phpstan/"
       }
+  },
+  "require-dev": {
+    "phpunit/phpunit": "11"
   }
 }
